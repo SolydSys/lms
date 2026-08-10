@@ -10,9 +10,9 @@ dynamic = ["version"]
 dependencies = [
     # core dependencies
     "websocket_client~=1.6.4",
-    "markdown~=3.5.1",
+    "markdown~=3.8.1",
     "beautifulsoup4>=4.12,<4.14",
-    "lxml~=6.0.2",
+    "lxml~=6.1.0",
     "cairocffi==1.5.1",
     "fuzzywuzzy~=0.18.0",
 ]
@@ -84,4 +84,3 @@ index_html_path = "../lms/www/_lms.html"
 Homepage = "https://frappe.io/learning"
 Repository = "https://github.com/frappe/lms.git"
 "Bug Reports" = "https://github.com/frappe/lms/issues"
-
